@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; script-src 'sha256-A3MPWPggqheYPQsmjxPNlA1pYlhZcxESes5Z5qkBE1s='; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+  <meta name="referrer" content="no-referrer">
+  <title>Waymino</title>
+  <meta name="description" content="Waymino · Camino de Santiago. Elige tu idioma · Choose your language · Escolhe o teu idioma · Scegli la lingua · Wähle deine Sprache.">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#FBF6EA" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0C1524" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="assets/sello.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/site.css">
+  <link rel="alternate" hreflang="es" href="es/index.html">
+  <link rel="alternate" hreflang="en" href="en/index.html">
+  <link rel="alternate" hreflang="pt" href="pt/index.html">
+  <link rel="alternate" hreflang="it" href="it/index.html">
+  <link rel="alternate" hreflang="de" href="de/index.html">
+  <link rel="alternate" hreflang="x-default" href="index.html">
+  <!-- Redirección al idioma del navegador. Sin JS, se ven los enlaces de abajo. Si cambias
+       este script, recalcula su hash sha256 en la Content-Security-Policy (ver README). -->
+  <script>(function(){var s=['es','en','pt','it','de'],l=navigator.languages||[navigator.language||''];for(var i=0;i<l.length;i++){var c=String(l[i]).slice(0,2).toLowerCase();if(s.indexOf(c)>-1){location.replace(c+'/index.html');return;}}})();</script>
+</head>
+<body>
+  <main id="contenido" class="wrap">
+    <div class="chooser">
+      <span class="brand">
+        <picture>
+          <source srcset="assets/logo-oscuro.svg" media="(prefers-color-scheme: dark)">
+          <img src="assets/logo.svg" alt="Waymino" width="210" height="53">
+        </picture>
+      </span>
+      <h1>Elige tu idioma <span lang="en">· Choose your language</span></h1>
+      <ul>
+        <li><a href="es/index.html" hreflang="es" lang="es">Español <span>ES</span></a></li>
+        <li><a href="en/index.html" hreflang="en" lang="en">English <span>EN</span></a></li>
+        <li><a href="pt/index.html" hreflang="pt" lang="pt">Português <span>PT</span></a></li>
+        <li><a href="it/index.html" hreflang="it" lang="it">Italiano <span>IT</span></a></li>
+        <li><a href="de/index.html" hreflang="de" lang="de">Deutsch <span>DE</span></a></li>
+      </ul>
+    </div>
+  </main>
+</body>
+</html>

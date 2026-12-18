@@ -1,0 +1,5 @@
+# Web legal de Waymino.
+User-agent: *
+Allow: /
+
+Sitemap: https://isma123nassif.github.io/waymino-legal/sitemap.xml
